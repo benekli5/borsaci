@@ -10,7 +10,7 @@ This bypasses the public Gemini API limitations and allows OAuth authentication.
 
 import asyncio
 import json
-from typing import Optional, Any, AsyncIterator
+from typing import Optional, AsyncIterator
 from dataclasses import dataclass
 import aiohttp
 

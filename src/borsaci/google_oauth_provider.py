@@ -10,10 +10,9 @@ This bypasses the public Generative Language API which requires the
 'generative-language' scope (not available on Gemini CLI OAuth client).
 """
 
-from typing import Optional, Union
+from typing import Optional
 from dataclasses import dataclass
 
-from pydantic_ai.models import Model, KnownModelName
 from pydantic_ai.models.function import FunctionModel, AgentInfo
 from pydantic_ai.messages import (
     ModelMessage,

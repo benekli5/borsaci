@@ -8,7 +8,6 @@ import shutil
 import re
 import os
 import sys
-import threading
 from http.server import HTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlencode, urlparse, parse_qs
 import webbrowser
@@ -510,7 +509,7 @@ async def login_google_oauth(
     use_manual = force_manual or should_use_manual_oauth_flow()
 
     if use_manual:
-        print(f"\n🔗 Bu URL'yi tarayıcınızda açın:\n")
+        print("\n🔗 Bu URL'yi tarayıcınızda açın:\n")
         print(f"  {auth_url}\n")
         print("Google'da giriş yaptıktan sonra yönlendirildiğiniz URL'yi buraya yapıştırın.")
         print("(URL http://localhost:8086/oauth2callback?code=... formatında olacak)\n")
@@ -535,7 +534,7 @@ async def login_google_oauth(
         except Exception as e:
             # Fallback to manual if browser fails
             print(f"⚠️  Browser açılamadı: {e}")
-            print(f"\n🔗 Bu URL'yi tarayıcınızda açın:\n")
+            print("\n🔗 Bu URL'yi tarayıcınızda açın:\n")
             print(f"  {auth_url}\n")
             print("Google'da giriş yaptıktan sonra yönlendirildiğiniz URL'yi buraya yapıştırın.\n")
 
